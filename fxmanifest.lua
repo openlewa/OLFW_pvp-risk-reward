@@ -2,6 +2,7 @@ fx_version 'cerulean'
 game 'gta5'
 
 name 'pvp-risk-reward'
+author 'openlewa'
 description 'PvP economy and bounty rules'
 version '1.0.0'
 
